@@ -1,0 +1,30 @@
+{
+    "UxmlGuid": "a46b413628ead2741b3f18161ff27f48",
+    "UxmlPath": "Assets/GameUI.uxml",
+    "CanvasX": -899,
+    "CanvasY": -1272,
+    "CanvasWidth": 3568,
+    "CanvasHeight": 1857,
+    "MatchGameView": false,
+    "ZoomScale": 0.6499999761581421,
+    "PanOffset": {
+        "x": 637.8931884765625,
+        "y": 861.4414672851563
+    },
+    "ColorModeBackgroundOpacity": 1.0,
+    "ImageModeCanvasBackgroundOpacity": 1.0,
+    "CameraModeCanvasBackgroundOpacity": 1.0,
+    "EnableCanvasBackground": true,
+    "CanvasBackgroundMode": 0,
+    "CanvasBackgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+    },
+    "CanvasBackgroundImage": {
+        "instanceID": 0
+    },
+    "CanvasBackgroundImageScaleMode": 1,
+    "CanvasBackgroundCameraName": ""
+}
